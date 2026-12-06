@@ -1,0 +1,194 @@
+<svg aria-labelledby="heading detail" font-family="Arial, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="0 0 1100 510" role="img">
+  <title id="heading">Signed effects by position</title>
+  <desc id="detail">30 of 30 measurements. Horizontal bars span possible positions. Darker markers indicate smaller supplied p-values.</desc>
+  <rect width="1100" height="510" fill="#f8faff" rx="24" />
+  <text font-size="30" font-weight="600" text-anchor="start" x="42" y="53" fill="#142241">Signed effects by position</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="43" y="84" fill="#455474">30 of 30 observations shown</text>
+  <text font-size="16" font-weight="600" text-anchor="start" x="628" y="46" fill="#455474">p-value</text>
+  <line stroke-width="7" stroke-linecap="round" x1="706.000" x2="754.000" y1="41.000" y2="41.000" stroke="#63b5cb" />
+  <text font-size="14" font-weight="400" text-anchor="middle" x="730" y="70" fill="#455474">1</text>
+  <line stroke-width="7" stroke-linecap="round" x1="777.000" x2="825.000" y1="41.000" y2="41.000" stroke="#5a91c1" />
+  <text font-size="14" font-weight="400" text-anchor="middle" x="801" y="70" fill="#455474">0.1</text>
+  <line stroke-width="7" stroke-linecap="round" x1="848.000" x2="896.000" y1="41.000" y2="41.000" stroke="#506db7" />
+  <text font-size="14" font-weight="400" text-anchor="middle" x="872" y="70" fill="#455474">0.01</text>
+  <line stroke-width="7" stroke-linecap="round" x1="919.000" x2="967.000" y1="41.000" y2="41.000" stroke="#4649ad" />
+  <text font-size="14" font-weight="400" text-anchor="middle" x="943" y="70" fill="#455474">0.001</text>
+  <line stroke-width="7" stroke-linecap="round" x1="990.000" x2="1038.000" y1="41.000" y2="41.000" stroke="#3d25a3" />
+  <text font-size="14" font-weight="400" text-anchor="middle" x="1014" y="70" fill="#455474">≤0.0001</text>
+  <text font-size="16" font-weight="600" text-anchor="start" x="42" y="121" fill="#455474">Effect</text>
+  <line stroke-width="1" stroke-linecap="round" x1="94.000" x2="1044.000" y1="377.000" y2="377.000" stroke="#dce2ef" />
+  <text font-size="15" font-weight="400" text-anchor="end" x="79" y="382" fill="#455474">-3.6</text>
+  <line stroke-width="1" stroke-linecap="round" x1="94.000" x2="1044.000" y1="316.000" y2="316.000" stroke="#dce2ef" />
+  <text font-size="15" font-weight="400" text-anchor="end" x="79" y="321" fill="#455474">-1.8</text>
+  <line stroke-width="1.4" stroke-linecap="round" x1="94.000" x2="1044.000" y1="255.000" y2="255.000" stroke="#8492af" />
+  <text font-size="15" font-weight="400" text-anchor="end" x="79" y="260" fill="#455474">0</text>
+  <line stroke-width="1" stroke-linecap="round" x1="94.000" x2="1044.000" y1="194.000" y2="194.000" stroke="#dce2ef" />
+  <text font-size="15" font-weight="400" text-anchor="end" x="79" y="199" fill="#455474">1.8</text>
+  <line stroke-width="1" stroke-linecap="round" x1="94.000" x2="1044.000" y1="133.000" y2="133.000" stroke="#dce2ef" />
+  <text font-size="15" font-weight="400" text-anchor="end" x="79" y="138" fill="#455474">3.6</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="94.0" y="408" fill="#455474">1</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="212.75" y="408" fill="#455474">16</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="331.5" y="408" fill="#455474">31</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="450.25" y="408" fill="#455474">46</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="569.0" y="408" fill="#455474">61</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="687.75" y="408" fill="#455474">76</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="806.5" y="408" fill="#455474">91</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="925.25" y="408" fill="#455474">106</text>
+  <text font-size="14" font-weight="400" text-anchor="middle" x="1044.0" y="408" fill="#455474">121</text>
+  <text font-size="17" font-weight="600" text-anchor="middle" x="569.0" y="442" fill="#455474">Position</text>
+  <text font-size="15" font-weight="400" text-anchor="start" x="43" y="482" fill="#455474">A dot marks a position or an interval midpoint. A horizontal bar spans the reported interval.</text>
+  <g class="observation">
+    <title>Position 73-80, effect 3.6, p = 1e-05</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="691.708" x2="691.708" y1="255.000" y2="133.000" stroke="#3d25a3" />
+    <line stroke-width="3.5" stroke-linecap="round" x1="664.000" x2="719.417" y1="133.000" y2="133.000" stroke="#3d25a3" />
+    <circle stroke-width="1" cx="691.708" cy="133.000" r="4.8" fill="#3d25a3" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 17, effect 3.2, p = 3e-05</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="220.667" x2="220.667" y1="255.000" y2="146.556" stroke="#3d25a3" />
+    <circle stroke-width="1" cx="220.667" cy="146.556" r="4.8" fill="#3d25a3" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 45, effect -3.1, p = 0.0006</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="442.333" x2="442.333" y1="255.000" y2="360.056" stroke="#4441ab" />
+    <circle stroke-width="1" cx="442.333" cy="360.056" r="4.8" fill="#4441ab" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 83, effect 2.9, p = 0.0012</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="743.167" x2="743.167" y1="255.000" y2="156.722" stroke="#474cae" />
+    <circle stroke-width="1" cx="743.167" cy="156.722" r="4.8" fill="#474cae" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 101-107, effect -2.8, p = 5e-05</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="909.417" x2="909.417" y1="255.000" y2="349.889" stroke="#3d25a3" />
+    <line stroke-width="3.5" stroke-linecap="round" x1="885.667" x2="933.167" y1="349.889" y2="349.889" stroke="#3d25a3" />
+    <circle stroke-width="1" cx="909.417" cy="349.889" r="4.8" fill="#3d25a3" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 47, effect -2.5, p = 0.0002</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="458.167" x2="458.167" y1="255.000" y2="339.722" stroke="#4030a6" />
+    <circle stroke-width="1" cx="458.167" cy="339.722" r="4.8" fill="#4030a6" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 66, effect 2.5, p = 0.001</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="608.583" x2="608.583" y1="255.000" y2="170.278" stroke="#4649ad" />
+    <circle stroke-width="1" cx="608.583" cy="170.278" r="4.8" fill="#4649ad" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 14, effect 2.3, p = 0.002</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="196.917" x2="196.917" y1="255.000" y2="177.056" stroke="#4954b0" />
+    <circle stroke-width="1" cx="196.917" cy="177.056" r="4.8" fill="#4954b0" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 41, effect -2.3, p = 0.004</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="410.667" x2="410.667" y1="255.000" y2="332.944" stroke="#4c5fb3" />
+    <circle stroke-width="1" cx="410.667" cy="332.944" r="4.8" fill="#4c5fb3" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 110, effect -2.1, p = 0.009</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="956.917" x2="956.917" y1="255.000" y2="326.167" stroke="#506bb7" />
+    <circle stroke-width="1" cx="956.917" cy="326.167" r="4.8" fill="#506bb7" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 20, effect 1.9, p = 0.019</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="244.417" x2="244.417" y1="255.000" y2="190.611" stroke="#5377ba" />
+    <circle stroke-width="1" cx="244.417" cy="190.611" r="4.8" fill="#5377ba" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 97, effect -1.9, p = 0.005</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="854.000" x2="854.000" y1="255.000" y2="319.389" stroke="#4d62b4" />
+    <circle stroke-width="1" cx="854.000" cy="319.389" r="4.8" fill="#4d62b4" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 68, effect 1.7, p = 0.025</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="624.417" x2="624.417" y1="255.000" y2="197.389" stroke="#547bbb" />
+    <circle stroke-width="1" cx="624.417" cy="197.389" r="4.8" fill="#547bbb" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 39, effect -1.6, p = 0.017</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="394.833" x2="394.833" y1="255.000" y2="309.222" stroke="#5275b9" />
+    <circle stroke-width="1" cx="394.833" cy="309.222" r="4.8" fill="#5275b9" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 85, effect 1.6, p = 0.022</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="759.000" x2="759.000" y1="255.000" y2="200.778" stroke="#5379ba" />
+    <circle stroke-width="1" cx="759.000" cy="200.778" r="4.8" fill="#5379ba" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 49-55, effect -1.5, p = 0.009</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="497.750" x2="497.750" y1="255.000" y2="305.833" stroke="#506bb7" />
+    <line stroke-width="3.5" stroke-linecap="round" x1="474.000" x2="521.500" y1="305.833" y2="305.833" stroke="#506bb7" />
+    <circle stroke-width="1" cx="497.750" cy="305.833" r="4.8" fill="#506bb7" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 23-30, effect 1.4, p = 0.005</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="295.875" x2="295.875" y1="255.000" y2="207.556" stroke="#4d62b4" />
+    <line stroke-width="3.5" stroke-linecap="round" x1="268.167" x2="323.583" y1="207.556" y2="207.556" stroke="#4d62b4" />
+    <circle stroke-width="1" cx="295.875" cy="207.556" r="4.8" fill="#4d62b4" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 63, effect 1.2, p = 0.09</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="584.833" x2="584.833" y1="255.000" y2="214.333" stroke="#598fc1" />
+    <circle stroke-width="1" cx="584.833" cy="214.333" r="4.8" fill="#598fc1" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 11, effect 1.1, p = 0.033</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="173.167" x2="173.167" y1="255.000" y2="217.722" stroke="#5580bc" />
+    <circle stroke-width="1" cx="173.167" cy="217.722" r="4.8" fill="#5580bc" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 7, effect -0.8, p = 0.13</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="141.500" x2="141.500" y1="255.000" y2="282.111" stroke="#5b95c2" />
+    <circle stroke-width="1" cx="141.500" cy="282.111" r="4.8" fill="#5b95c2" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 94, effect -0.8, p = 0.057</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="830.250" x2="830.250" y1="255.000" y2="282.111" stroke="#5788bf" />
+    <circle stroke-width="1" cx="830.250" cy="282.111" r="4.8" fill="#5788bf" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 61, effect 0.7, p = 0.21</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="569.000" x2="569.000" y1="255.000" y2="231.278" stroke="#5d9dc4" />
+    <circle stroke-width="1" cx="569.000" cy="231.278" r="4.8" fill="#5d9dc4" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 88, effect 0.7, p = 0.16</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="782.750" x2="782.750" y1="255.000" y2="231.278" stroke="#5b98c3" />
+    <circle stroke-width="1" cx="782.750" cy="231.278" r="4.8" fill="#5b98c3" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 114, effect -0.7, p = 0.24</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="988.583" x2="988.583" y1="255.000" y2="278.722" stroke="#5d9fc5" />
+    <circle stroke-width="1" cx="988.583" cy="278.722" r="4.8" fill="#5d9fc5" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 4, effect 0.6, p = 0.31</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="117.750" x2="117.750" y1="255.000" y2="234.667" stroke="#5ea3c6" />
+    <circle stroke-width="1" cx="117.750" cy="234.667" r="4.8" fill="#5ea3c6" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 32, effect 0.5, p = 0.401</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="339.417" x2="339.417" y1="255.000" y2="238.056" stroke="#5fa7c7" />
+    <circle stroke-width="1" cx="339.417" cy="238.056" r="4.8" fill="#5fa7c7" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 36, effect -0.4, p = 0.65</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="371.083" x2="371.083" y1="255.000" y2="268.556" stroke="#61aec9" />
+    <circle stroke-width="1" cx="371.083" cy="268.556" r="4.8" fill="#61aec9" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 90, effect -0.4, p = 0.23</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="798.583" x2="798.583" y1="255.000" y2="268.556" stroke="#5d9ec5" />
+    <circle stroke-width="1" cx="798.583" cy="268.556" r="4.8" fill="#5d9ec5" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 118, effect 0.4, p = 0.37</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="1020.250" x2="1020.250" y1="255.000" y2="241.444" stroke="#5fa5c7" />
+    <circle stroke-width="1" cx="1020.250" cy="241.444" r="4.8" fill="#5fa5c7" stroke="#f8faff" />
+  </g>
+  <g class="observation">
+    <title>Position 58, effect -0.3, p = 0.35</title>
+    <line stroke-width="2.8" stroke-linecap="round" x1="545.250" x2="545.250" y1="255.000" y2="265.167" stroke="#5fa5c6" />
+    <circle stroke-width="1" cx="545.250" cy="265.167" r="4.8" fill="#5fa5c6" stroke="#f8faff" />
+  </g>
+</svg>
